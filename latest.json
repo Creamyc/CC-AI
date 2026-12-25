@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.5",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.5.exe",
-    "sha256":  "a5cbef780f3bc5e73bbb1967b8db0df3cbf1f1e4c18ed548690ca919f14261c0",
-    "size":  2285056,
-    "notes":  "Fixes a blank square in the title bar. The download page is new."
+    "version":  "0.1.6",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.6.exe",
+    "sha256":  "3f0afc43cc7ea523de37792e5ef9605b057469d7620d69efe5953406968a8b2e",
+    "size":  2295296,
+    "notes":  "New: your own Never allow list for files, commands and websites. Six more models (gpt-oss, Mistral, Phi). Every model now shows what it is known to refuse or restrict."
 }

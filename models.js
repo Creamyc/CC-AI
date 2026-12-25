@@ -1,6 +1,6 @@
 // Model catalog, the "will it fit" maths, and Hugging Face search.
 // File sizes (decimal GB), licenses and context limits were read from the
-// Hugging Face API on 2026-12-22.
+// Hugging Face API on 2026-12-22, the last six on 2026-12-25.
 import { state } from './store.js';
 const GIB = 1.073741824;
 
@@ -32,7 +32,46 @@ export const CATALOG = [
     note: 'Very popular and very large. Only part of it works at a time.', quants: { Q4_K_M: 35.18, Q5_K_M: 42.38, Q8_0: 59.99 } },
   { id: 'qwen3-coder-next', name: 'Qwen3 Coder Next', size: '80B', repo: 'unsloth/Qwen3-Coder-Next-GGUF', license: 'Apache 2.0', ctx: 256, kv: 0.05, moe: true,
     note: 'For workstations with 64 GB of memory or more.', quants: { Q4_K_M: 48.53, Q5_K_M: 56.85, Q8_0: 84.81 } },
+  { id: 'gpt-oss-20b', name: 'gpt-oss 20B', size: '20B', repo: 'unsloth/gpt-oss-20b-GGUF', license: 'Apache 2.0', ctx: 128, kv: 0.047, moe: true,
+    note: 'OpenAI’s open model, made to use tools. Only part of it works at a time.', quants: { Q4_K_M: 11.62, Q5_K_M: 11.72, Q8_0: 12.11 } },
+  { id: 'devstral-small-2', eyes: 0.88, name: 'Devstral Small 2 24B', size: '24B', repo: 'unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF', license: 'Apache 2.0', ctx: 256, kv: 0.156,
+    note: 'Mistral’s coding model. Long conversations take a lot of memory.', quants: { Q4_K_M: 14.33, Q5_K_M: 16.76, Q8_0: 25.06 } },
+  { id: 'ministral-3-14b', eyes: 0.88, name: 'Ministral 3 14B', size: '14B', repo: 'unsloth/Ministral-3-14B-Instruct-2512-GGUF', license: 'Apache 2.0', ctx: 256, kv: 0.156,
+    note: 'Mistral’s general model for graphics cards with 12 GB or more.', quants: { Q4_K_M: 8.24, Q5_K_M: 9.62, Q8_0: 14.36 } },
+  { id: 'ministral-3-8b', eyes: 0.86, name: 'Ministral 3 8B', size: '8B', repo: 'unsloth/Ministral-3-8B-Instruct-2512-GGUF', license: 'Apache 2.0', ctx: 256, kv: 0.133,
+    note: 'Mistral’s smaller general model.', quants: { Q4_K_M: 5.20, Q5_K_M: 6.06, Q8_0: 9.03 } },
+  { id: 'phi-4', name: 'Phi-4 14B', size: '14B', repo: 'unsloth/phi-4-GGUF', license: 'MIT', ctx: 16, kv: 0.195,
+    note: 'Microsoft’s model. It keeps only short conversations in mind.', quants: { Q4_K_M: 8.89, Q5_K_M: 10.41, Q8_0: 15.58 } },
+  { id: 'phi-4-mini', name: 'Phi-4 mini', size: '4B', repo: 'unsloth/Phi-4-mini-instruct-GGUF', license: 'MIT', ctx: 128, kv: 0.125,
+    note: 'Microsoft’s small model for PCs without a graphics card.', quants: { Q4_K_M: 2.49, Q5_K_M: 2.85, Q8_0: 4.08 } },
 ];
+
+// What each model is known to limit -------------------------------------------
+// Only what the maker's documents or published studies say, read on 2026-12-25.
+// It is not our own test, and a model with few tags can still refuse things.
+const CHINA = 'China politics filtered', LIKELY = 'China politics: likely', SILENT = 'Maker says little';
+const STUDY = 'https://arxiv.org/abs/2603.05494';
+const qwenKin = { tags: [LIKELY], why: 'Its page says nothing about refusals. Other Qwen3 models were found to dodge or give false answers on topics that are sensitive in China. This one was not studied.', src: STUDY };
+const mistral = { tags: [SILENT], why: 'Its page lists no refused topics or safety training. It asks you not to violate other people’s rights.' };
+const phi = { tags: ['Safety trained'], why: 'Microsoft says it was trained to avoid harmful content.' };
+const LIMITS = {
+  'qwen3.5-9b': { tags: [CHINA], why: 'An independent study of this model found a built-in filter for topics that are sensitive in China. Its own page says nothing about refusals.', src: 'https://vas-blog.pages.dev/qwen-censorship/' },
+  'qwen3.8-27b': qwenKin, 'qwen4-35b': qwenKin, 'qwen3-coder-30b': qwenKin, 'qwen3-coder-next': qwenKin,
+  'qwen2.5-coder-14b': qwenKin, 'qwen2.5-coder-7b': qwenKin, 'qwen2.5-coder-1.5b': qwenKin,
+  'qwen2.5-coder-3b': { ...qwenKin, tags: [LIKELY, 'Not for business use'], why: qwenKin.why + ' Its Qwen Research License is for non-commercial use.' },
+  'gemma-4-26b': { tags: ['Sexual content', 'Hate', 'Harassment', 'Child abuse'], why: 'Google says it was safety tested and improved on these kinds of content, so expect it to refuse them.' },
+  'gpt-oss-20b': { tags: ['Illegal how-to', 'Follow the law'], why: 'OpenAI says it was trained to refuse things like advice on breaking the law. Using it means agreeing to obey the law. It was tested on health questions, not blocked from them.', src: 'https://arxiv.org/abs/2508.10925' },
+  'phi-4': phi,
+  'phi-4-mini': { tags: ['Safety trained', 'Can over-refuse'], why: phi.why + ' Its page warns that it may sometimes refuse for no clear reason.' },
+  'devstral-small-2': mistral, 'ministral-3-14b': mistral, 'ministral-3-8b': mistral,
+  'ornith-1.5-9b': { tags: [SILENT], why: 'Its page says nothing about refusals. It is built on other open models, so it may share some of their limits.' },
+};
+/** {tags, why, src?} for a model. A tag says what it tends to refuse or restrict. */
+export function limits(m) {
+  if (LIMITS[m.id]) return LIMITS[m.id];
+  if (/abliterat|uncensor|heretic|derestrict/i.test(m.repo || m.name)) return { tags: ['Refusals removed'], why: 'Its name says the refusals were taken out. It may give dangerous or wrong answers with confidence. We have not checked it.' };
+  return { tags: ['Not checked'], why: 'We have not read up on what this model refuses. Look at its page before you rely on it.' };
+}
 
 export const QUANT_HELP = { Q4_K_M: 'Smallest', Q5_K_M: 'Balanced', Q8_0: 'Most accurate' };
 
