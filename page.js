@@ -16,3 +16,28 @@ form.addEventListener('change', show);
 form.addEventListener('submit', e => e.preventDefault());
 form.hidden = false;
 requestAnimationFrame(() => requestAnimationFrame(show));
+
+// The download count. GitHub counts every download of an installer attached to a release,
+// so the buttons point there once the release of this version exists. Updates that the
+// app fetches by itself come from this site and are not counted.
+const buttons = [...document.querySelectorAll('.dl')], file = buttons[0].getAttribute('href');
+async function count() {
+  if (document.hidden) return;
+  try {
+    const reply = await fetch('https://api.github.com/repos/Creamyc/CC-AI/releases?per_page=100', { headers: { accept: 'application/vnd.github+json' } });
+    if (!reply.ok) return;  // asked too often, or GitHub is down: keep what is shown
+    const assets = (await reply.json()).flatMap(r => r.assets).filter(a => /^CC-AI-Setup-[\d.]+\.exe$/.test(a.name));
+    const mine = assets.find(a => a.name === file);
+    if (mine) for (const b of buttons) b.href = mine.browser_download_url;
+    const total = assets.reduce((n, a) => n + a.download_count, 0);
+    for (const p of document.querySelectorAll('.count')) {
+      p.hidden = !total;
+      p.querySelector('b').textContent = total.toLocaleString('en');
+      p.querySelector('.word').textContent = total === 1 ? 'download' : 'downloads';
+    }
+  } catch { /* offline: the page works without the number */ }
+}
+count();
+// GitHub allows 60 questions an hour, so every other minute is plenty.
+setInterval(count, 120e3);
+document.addEventListener('visibilitychange', count);

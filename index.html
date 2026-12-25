@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com">
 <meta name="description" content="A free Windows app that runs AI models on your own PC and works in your code, documents and apps.">
 <title>CC AI: AI that runs on your own PC</title>
 <link rel="stylesheet" href="style.css">
@@ -12,15 +12,16 @@
 <body>
 <header class="top wrap">
   <b class="mark">CC AI</b>
-  <nav><a href="#does">What it does</a><a href="#need">What you need</a><a href="#safe">Safety</a><a href="#get">Download</a></nav>
+  <nav><a href="#install">Install</a><a href="#does">What it does</a><a href="#need">What you need</a><a href="#questions">Questions</a><a href="#get">Download</a></nav>
 </header>
 <main>
 <section class="hero wrap">
   <div>
     <h1>AI that runs on your own PC</h1>
     <p class="lead">CC AI checks your hardware, downloads a model that fits and runs it on your machine. It works in your code, reads your documents and uses your apps. Free, with no usage limit.</p>
-    <a class="button" href="CC-AI-Setup-0.1.4.exe" download>Download for Windows</a>
-    <p class="small">Version 0.1.4, 2.2 MB. Models are separate downloads, from about 1 GB.</p>
+    <a class="button dl" href="CC-AI-Setup-0.1.5.exe" download>Download for Windows</a>
+    <p class="count" hidden><span class="live" aria-hidden="true"></span><span><b></b> <span class="word"></span></span></p>
+    <p class="small">Version 0.1.5, 2.2 MB. Models are separate downloads, from about 1 GB.</p>
   </div>
   <form class="fit" id="fit" hidden aria-labelledby="fit-title">
     <h2 id="fit-title">What would run on your PC?</h2>
@@ -44,20 +45,38 @@
 
 <figure class="shot wrap"><img src="shots/work.png" width="1264" height="808" alt="CC AI after fixing a bug: the chat shows the files it read and changed, next to the changes themselves"></figure>
 
-<section class="wrap rows" id="does">
-  <h2>What it does</h2>
-  <div><h3>Works in your code</h3><p>Reads and edits the files in your project, runs your tests, and keeps going until they pass. Every change can be looked over and taken back.</p></div>
-  <div><h3>Answers from your documents</h3><p>Add PDFs, Word files, slides, spreadsheets and notes. Answers show which passages they came from.</p></div>
-  <div><h3>Repeats what you show it</h3><p>Do a task once in the browser or in a program, and it can do it again. It asks you to fill in passwords yourself.</p></div>
-  <div><h3>Uses a browser and your programs</h3><p>Searches and reads in its own Chrome or Edge window, and can use other Windows programs and the page you have open in your own browser, such as to play chess against the computer. Both are off until you turn them on.</p></div>
-  <div><h3>Runs your website</h3><p>Opens it inside the app, reads its console and errors, clicks and types on it, and fixes what is wrong.</p></div>
-  <div><h3>Listens, speaks and draws</h3><p>Talk instead of typing, have answers read aloud, and make pictures with an image model, also straight into your project. All of it runs on your PC.</p></div>
-  <div><h3>Trains your own models</h3><p>Teach a small model your way of answering from your own examples, or make a tiny one from scratch. All of it runs on your PC.</p></div>
-  <div><h3>Reaches your phone</h3><p>Chat with the model on your PC from your phone on the same home network, after typing a code the PC shows you.</p></div>
-  <div><h3>Finds models for you</h3><p>Search Hugging Face and download with one click, or connect a model that runs on another PC.</p></div>
+<section class="wrap" id="install">
+  <h2>Up and running in three steps</h2>
+  <ol class="steps">
+    <li><h3>Download and open it</h3><p>Run the file once. After that you open CC AI from its icon or the Start menu.</p></li>
+    <li><h3>Let it past Windows</h3><p>The installer is not signed yet, so Windows may say it protected your PC. If you got the file from this page, choose <b>More info</b>, then <b>Run anyway</b>.</p></li>
+    <li><h3>Take the model it suggests</h3><p>CC AI reads your hardware and picks one that fits. Press <b>Download and run</b> and start typing.</p></li>
+  </ol>
 </section>
 
-<figure class="shot wrap"><img src="shots/documents.png" width="1264" height="808" alt="The Documents page of CC AI with a few added notes" loading="lazy"></figure>
+<section class="wrap" id="does">
+  <h2>What it does</h2>
+  <div class="groups">
+    <div class="group"><h3>Build with it</h3><dl>
+      <dt>Works in your code</dt><dd>Reads and edits the files in your project, runs your tests, and keeps going until they pass. Every change can be looked over and taken back.</dd>
+      <dt>Runs your website</dt><dd>Opens it inside the app, reads its console and errors, clicks and types on it, and fixes what is wrong.</dd>
+      <dt>Uses a browser and your programs</dt><dd>Searches and reads in its own Chrome or Edge window, and can use other Windows programs and the page open in your own browser, such as to play chess against the computer. Off until you turn it on.</dd>
+      <dt>Repeats what you show it</dt><dd>Do a task once in the browser or in a program, and it can do it again. You fill in passwords yourself.</dd>
+    </dl></div>
+    <div class="group"><h3>Make it yours</h3><dl>
+      <dt>Trains your own models</dt><dd>Teach a small model your way of answering from your own examples, or make a tiny one from scratch.</dd>
+      <dt>Finds models for you</dt><dd>Search Hugging Face and download with one click, to the drive you choose. Or connect a model that runs on another PC.</dd>
+      <dt>Answers from your documents</dt><dd>Add PDFs, Word files, slides, spreadsheets and notes. Answers show which passages they came from.</dd>
+    </dl></div>
+    <div class="group"><h3>Live with it</h3><dl>
+      <dt>Listens, speaks and draws</dt><dd>Talk instead of typing, have answers read aloud, and make pictures, also straight into your project.</dd>
+      <dt>Reaches your phone</dt><dd>Chat with the model on your PC from your phone on the same home network, after typing a code the PC shows you.</dd>
+      <dt>Keeps you in charge</dt><dd>See what takes up space, set a storage limit, and choose when to update.</dd>
+    </dl></div>
+  </div>
+</section>
+
+<figure class="shot wrap"><img src="shots/train.png" width="1264" height="808" alt="The Train page of CC AI with a list of examples a model learns from" loading="lazy"><figcaption class="small">The Train page: show a model the answers you want.</figcaption></figure>
 
 <section class="wrap rows" id="need">
   <h2>What you need</h2>
@@ -76,14 +95,24 @@
   <p class="small">No safety net is complete. Code the AI wrote has your full rights once you start it yourself.</p>
 </section>
 
+<section class="wrap faq" id="questions">
+  <h2>Questions</h2>
+  <details><summary>Is it really free?</summary><p>Yes. The model runs on your own PC, so there is no account, no subscription and no message limit.</p></details>
+  <details><summary>Does what I type leave my PC?</summary><p>A model on your PC answers without sending your chat to an AI company. Web research, the browser and tools you connect do send what they need to work, and a model on another computer receives what you type.</p></details>
+  <details><summary>Will it be as smart as the big online assistants?</summary><p>No. Models that fit on a home PC are smaller. They do well at everyday questions and smaller coding jobs, and make more mistakes on hard ones.</p></details>
+  <details><summary>How do updates work?</summary><p>The app tells you when there is a new version. Update right away, or later.</p></details>
+  <details><summary>How do I remove it?</summary><p>In Windows, under Installed apps. It asks whether your chats and models should go too.</p></details>
+</section>
+
 <section class="wrap get" id="get">
   <h2>Get CC AI</h2>
   <p>For 64-bit Windows 11, or Windows 10 with the WebView2 runtime. It installs for your user only, without administrator rights, and updates itself.</p>
-  <a class="button" href="CC-AI-Setup-0.1.4.exe" download>Download for Windows</a>
-  <p class="small">Version 0.1.4, released 25 December 2026, 2.2 MB.</p>
-  <p class="notes">Update notice with Update now or Later, choose which drive holds models, a Storage page with a limit, a warning when a chat gets full, and an optional desktop icon.</p>
+  <a class="button dl" href="CC-AI-Setup-0.1.5.exe" download>Download for Windows</a>
+  <p class="count" hidden><span class="live" aria-hidden="true"></span><span><b></b> <span class="word"></span></span></p>
+  <p class="small">Version 0.1.5, released 25 December 2026, 2.2 MB.</p>
+  <p class="notes">Fixes a blank square in the title bar. The download page is new.</p>
   <p class="small">The installer is not signed with a certificate yet, so Windows warns that it does not know the publisher. You can check that your file is the right one with its SHA-256 checksum:</p>
-  <code>9ac1b3a6efa1954bb5e70d656bf44db9fcb6d49d5450b71271b33f6f64966ac0</code>
+  <code>a5cbef780f3bc5e73bbb1967b8db0df3cbf1f1e4c18ed548690ca919f14261c0</code>
 </section>
 </main>
 <footer class="wrap small">The models belong to their makers and come with their own licences.</footer>

@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.4",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.4.exe",
-    "sha256":  "9ac1b3a6efa1954bb5e70d656bf44db9fcb6d49d5450b71271b33f6f64966ac0",
+    "version":  "0.1.5",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.5.exe",
+    "sha256":  "a5cbef780f3bc5e73bbb1967b8db0df3cbf1f1e4c18ed548690ca919f14261c0",
     "size":  2285056,
-    "notes":  "Update notice with Update now or Later, choose which drive holds models, a Storage page with a limit, a warning when a chat gets full, and an optional desktop icon."
+    "notes":  "Fixes a blank square in the title bar. The download page is new."
 }

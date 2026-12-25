@@ -2,7 +2,7 @@
 
 A free Windows app that runs AI models on your own PC. It works in your code, runs your website, draws pictures, reads your documents and uses your apps. No account, no usage limit.
 
-**[Download for Windows](https://creamyc.github.io/CC-AI/)** (version 0.1.4)
+**[Download for Windows](https://creamyc.github.io/CC-AI/)** (version 0.1.5)
 
 ## What you need
 
