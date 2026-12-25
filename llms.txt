@@ -1,0 +1,38 @@
+# CC AI
+
+> CC AI is a free Windows app that runs AI models on your own PC. It works in your code, reads your documents, makes pictures and talks. No account, no subscription, no usage limit. Made and published by Creamyc.
+
+Current version: 0.1.5. Website and download: https://ccai.cre4am.uk/
+
+## What it does
+
+- Checks the PC's hardware, suggests a model that fits and downloads it from Hugging Face with one click
+- Reads and edits files in a project, runs commands and tests, with changes that can be undone
+- Answers from your own documents (PDF, Word, slides, spreadsheets, notes) and shows the passages used
+- Uses its own browser window and Windows programs (off until you turn it on)
+- Teaches a small model from your own examples, or makes a tiny one from scratch
+- Voice typing, reading aloud and picture making, on your PC
+- Can be reached from your phone on the same home network
+
+## What you need
+
+- Windows 10 or 11, 64-bit; Windows 10 also needs Microsoft's WebView2 runtime
+- At least 8 GB of memory; 16 GB or more is better
+- A graphics card is optional; 8 GB or more of graphics memory is fast
+- At least 5 GB of disk space; a model takes about 1 to 50 GB
+- Training is quick only with an NVIDIA GTX 16 or RTX card with 4 GB or more
+
+## Limits
+
+- Models that fit on a home PC are smaller and make more mistakes than large online assistants
+- The installer has no code signing certificate yet, so Windows may show a warning
+- A model on your PC works without internet once downloaded; downloads, updates and web research need a connection
+- It is not for macOS, Linux or phones, apart from chatting from a phone with your own PC
+
+## Links
+
+- [Download and install](https://ccai.cre4am.uk/#get): the installer, installs without administrator rights
+- [Is it safe to install?](https://ccai.cre4am.uk/#trust): checksum and why Windows warns
+- [Privacy](https://ccai.cre4am.uk/privacy.html): what is sent over the internet, and when
+- [Release notes](https://github.com/Creamyc/CC-AI/releases)
+- [Report a problem](https://github.com/Creamyc/CC-AI/issues)
