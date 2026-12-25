@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.6",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.6.exe",
-    "sha256":  "3f0afc43cc7ea523de37792e5ef9605b057469d7620d69efe5953406968a8b2e",
-    "size":  2295296,
-    "notes":  "New: your own Never allow list for files, commands and websites. Six more models (gpt-oss, Mistral, Phi). Every model now shows what it is known to refuse or restrict."
+    "version":  "0.1.7",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.7.exe",
+    "sha256":  "8f00234a1e139e610dbb8e79034fcdff59dcd6b126a5ea3ef516e23ea134a33c",
+    "size":  2527744,
+    "notes":  "New: a Help page. Send suggestions and bug reports from the app; error reports only if you say yes. Phone access with a QR code and clear reasons when it cannot connect. Settings grouped with search. The website check finds broken pictures and overlapping parts. Models can use the picture maker for sites. Layout fixes."
 }

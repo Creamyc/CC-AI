@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<meta name="description" content="Guides and answers for CC AI: set up a model, use it from your phone, make pictures, fix problems.">
+<title>Help: CC AI, a local AI app for Windows</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="icon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#a3c0f7">
+<link rel="canonical" href="https://ccai.cre4am.uk/help.html">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="help.js"></script>
+</head>
+<body>
+<header class="top wrap">
+  <a class="mark" href="./"><img src="logo.svg" width="24" height="24" alt="">CC AI</a>
+  <nav><a href="./">Back to the app's page</a></nav>
+</header>
+<main class="wrap doc faq">
+  <h1>Help</h1>
+  <p>Guides and answers. The same page is in the app, under Help.</p>
+  <input id="find" type="search" placeholder="What do you need help with?" aria-label="Search help" hidden>
+  <p id="none" hidden>Nothing matches. Try other words.</p>
+  <section id="start">
+    <h2>Getting started</h2>
+    <details><summary>Set up your first model</summary><p>CC AI reads your hardware and suggests a model that fits.</p><ol><li>Open Models.</li><li>Press Download and run on the suggested model. It is a large download, from about 1 GB.</li><li>When it says the model is running, open Chats and type.</li></ol></details>
+    <details><summary>Which model should I choose?</summary><p>Take the one CC AI suggests. A bigger model is smarter but slower and needs more memory. The tags on each model say how well it fits your PC, what it was good at in real tests, and whether it refuses some things.</p></details>
+    <details><summary>Let it work on your code</summary><ol><li>In Chats, choose Open a folder and pick your project.</li><li>Say what you want, for example: fix the failing test.</li><li>By default it asks before it edits or runs anything. Change that under Settings, Coding agent.</li></ol><p>Keep a copy of work you cannot lose. Backups makes one in a click.</p></details>
+    <details><summary>Take back what it changed</summary><p>Under your message, Revert to here puts files and chat back to before it. Each step also has its own Go back to before this step, and Review shows the changes line by line.</p></details>
+    <details><summary>Stop or change a message</summary><p>Press Esc to stop an answer. Edit under your message sends it again with your changes. Cancel message stops the answer and takes the message out.</p></details>
+  </section>
+  <section id="guides">
+    <h2>Guides</h2>
+    <details><summary>Use it from your phone</summary><ol><li>Put the PC and the phone on the same Wi-Fi.</li><li>Open Settings, Phone, and press Turn on.</li><li>Point the phone camera at the square code. Or type the address into the phone and then the 6-digit code.</li><li>Tick Keep it on to have it ready every time the app runs.</li></ol></details>
+    <details><summary>Make pictures</summary><ol><li>Open Settings, Voice and pictures, and get the picture maker (1.8 GB).</li><li>Type /image and describe the picture.</li><li>When it builds a website for you, it can draw the pictures for it. It asks first.</li></ol></details>
+    <details><summary>Let it try your website</summary><p>Ask it to run your site and check it. It opens the page inside the app, reads the errors, clicks and types, and looks for broken pictures and things that stick out or overlap. With a model that can see pictures, it also looks at the page.</p></details>
+    <details><summary>Ask about your documents</summary><ol><li>Open Documents and add PDF, Word, slide, spreadsheet or text files.</li><li>Ask your question in a chat. The answer shows which passages it used.</li></ol></details>
+    <details><summary>Let it use a browser and other programs</summary><p>Turn this on under Settings, Browser and apps. It gets a browser window of its own. Buttons that buy, send, post or delete are asked about every time.</p></details>
+    <details><summary>Teach a model your own way</summary><p>Open Train, write examples of the answers you want and start. The training kit is a download of about 2.4 GB. An NVIDIA card with 4 GB or more makes it quick.</p></details>
+    <details><summary>Save a task and repeat it</summary><p>Open Routines and record a task in the browser or a program. It can then do it again, without a model.</p></details>
+  </section>
+  <section id="problems">
+    <h2>When something is wrong</h2>
+    <details><summary>A model does not start, or the PC runs out of memory</summary><ol><li>Close games and other heavy programs.</li><li>Lower the context limit at the top of the window.</li><li>Try a smaller model.</li><li>Check the limits under Settings, Speed and memory.</li></ol></details>
+    <details><summary>Answers are very slow</summary><p>The model is probably too big for the graphics card, so part of it runs on the processor. Choose a model marked as fast on your PC, or lower the context limit.</p></details>
+    <details><summary>My phone cannot connect</summary><p>Settings, Phone shows what is wrong. The two usual causes are that Windows has marked your home network as Public (change it to Private), and that the Windows firewall has not let CC AI through (allow it for private networks). Guest Wi-Fi often keeps devices apart.</p></details>
+    <details><summary>It makes mistakes or gets stuck</summary><p>Small models do. Give it one thing at a time, name the file, and paste the error text. Turning up the effort helps with harder jobs. A larger model helps most.</p></details>
+    <details><summary>Windows shows a blue warning when I install</summary><p>CC AI has no paid code signing certificate yet. Check your file as described on the website, then choose More info and Run anyway.</p></details>
+    <details><summary>How do I report a bug or suggest something?</summary><p>Open Settings, Privacy and feedback, and choose Report a bug or Suggest.</p></details>
+  </section>
+  <section id="privacy">
+    <h2>Privacy and safety</h2>
+    <details><summary>Is it really free?</summary><p>Yes. The model runs on your own PC, so there is no account, no subscription and no message limit.</p></details>
+    <details><summary>Does what I type leave my PC?</summary><p>A model on your PC answers without sending your chat to an AI company. Web research, the browser and tools you connect send what they need, and a model on another computer receives what you type.</p></details>
+    <details><summary>What does the maker receive?</summary><p>Suggestions and bug reports you choose to send. Error reports only if you said yes: the error text, the app version and the Windows version, with folder names, emails and network addresses taken out. No chats, files or IP address are kept. Change it under Settings, Privacy and feedback.</p></details>
+    <details><summary>Does it work without internet?</summary><p>Yes, once a model is downloaded. Downloads, updates and web research need a connection.</p></details>
+    <details><summary>Can it damage my PC?</summary><p>Its file tools only write inside the folder you opened, commands run with few rights on a copy of it, and some things are refused in every mode. No safety net is complete: code you start yourself has your full rights.</p></details>
+    <details><summary>Where are my chats and models?</summary><p>In the CC AI folder under %LOCALAPPDATA%, unless you moved the models. Settings, Storage shows what takes space.</p></details>
+    <details><summary>How do I remove it?</summary><p>In Windows, under Installed apps. It asks whether your chats and models should go too.</p></details>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div><a class="mark" href="./"><img src="logo.svg" width="22" height="22" alt="">CC AI</a><p class="small">Made and published by Creamyc.</p></div>
+    <nav aria-label="The app"><h2>The app</h2><a href="./#get">Download</a><a href="https://github.com/Creamyc/CC-AI/releases">Release notes</a><a href="./#need">What you need</a></nav>
+    <nav aria-label="Help and trust"><h2>Help and trust</h2><a href="./#trust">Is it safe to install?</a><a href="help.html">Help and guides</a><a href="privacy.html">Privacy</a><a href="https://github.com/Creamyc/CC-AI/issues">Report a problem</a></nav>
+    <nav aria-label="Who makes it"><h2>Who makes it</h2><a href="https://github.com/Creamyc">Creamyc on GitHub</a><a href="https://cre4am.uk">cre4am.uk</a></nav>
+  </div>
+  <p class="wrap small">AI models belong to their makers and come with their own licences. CC AI can make mistakes, so check what matters.</p>
+</footer>
+</body>
+</html>
