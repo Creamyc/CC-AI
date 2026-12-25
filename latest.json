@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.2",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.2.exe",
-    "sha256":  "127ef7975acfca05b5cc23fc4261789f718d1d479d3c983155d30b637bc0a238",
-    "size":  2171904,
-    "notes":  "The AI can now use the page open in your own Edge or Chrome (turn on Windows apps), and play chess there against the computer."
+    "version":  "0.1.3",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.3.exe",
+    "sha256":  "1814f3a0092a4ad48d83b3e932b4cb15e75980deb8552c40bf130833c0436f72",
+    "size":  2277376,
+    "notes":  "New Train page: teach a small model from your own examples, or make a tiny one from scratch. Fast training needs an NVIDIA GTX 16 or RTX card."
 }

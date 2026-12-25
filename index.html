@@ -19,8 +19,8 @@
   <div>
     <h1>AI that runs on your own PC</h1>
     <p class="lead">CC AI checks your hardware, downloads a model that fits and runs it on your machine. It works in your code, reads your documents and uses your apps. Free, with no usage limit.</p>
-    <a class="button" href="CC-AI-Setup-0.1.2.exe" download>Download for Windows</a>
-    <p class="small">Version 0.1.2, 2.1 MB. Models are separate downloads, from about 1 GB.</p>
+    <a class="button" href="CC-AI-Setup-0.1.3.exe" download>Download for Windows</a>
+    <p class="small">Version 0.1.3, 2.2 MB. Models are separate downloads, from about 1 GB.</p>
   </div>
   <form class="fit" id="fit" hidden aria-labelledby="fit-title">
     <h2 id="fit-title">What would run on your PC?</h2>
@@ -52,6 +52,7 @@
   <div><h3>Uses a browser and your programs</h3><p>Searches and reads in its own Chrome or Edge window, and can use other Windows programs and the page you have open in your own browser, such as to play chess against the computer. Both are off until you turn them on.</p></div>
   <div><h3>Runs your website</h3><p>Opens it inside the app, reads its console and errors, clicks and types on it, and fixes what is wrong.</p></div>
   <div><h3>Listens, speaks and draws</h3><p>Talk instead of typing, have answers read aloud, and make pictures with an image model, also straight into your project. All of it runs on your PC.</p></div>
+  <div><h3>Trains your own models</h3><p>Teach a small model your way of answering from your own examples, or make a tiny one from scratch. All of it runs on your PC.</p></div>
   <div><h3>Reaches your phone</h3><p>Chat with the model on your PC from your phone on the same home network, after typing a code the PC shows you.</p></div>
   <div><h3>Finds models for you</h3><p>Search Hugging Face and download with one click, or connect a model that runs on another PC.</p></div>
 </section>
@@ -62,7 +63,8 @@
   <h2>What you need</h2>
   <div><h3>A Windows PC</h3><p>Windows 10 or 11, 64-bit, with at least 8 GB of memory. 16 GB or more is better. Windows 10 also needs Microsoft's WebView2 runtime, which usually comes with Edge.</p></div>
   <div><h3>A graphics card helps</h3><p>It runs without one, only slower. One with 8 GB or more, from NVIDIA, AMD or Intel, is fast.</p></div>
-  <div><h3>Disk space</h3><p>5 GB at least. A model takes about 1 to 50 GB, picture making 1.8 GB and voice typing 160 MB. The app downloads these for you when you ask.</p></div>
+  <div><h3>For training</h3><p>An extra download of about 2.4 GB plus the model. It is quick with an NVIDIA GTX 16 or RTX card with 4 GB or more; otherwise it runs on the processor, which is very slow.</p></div>
+  <div><h3>Disk space</h3><p>5 GB at least. A model takes about 1 to 50 GB, picture making 1.8 GB and voice typing 160 MB. Training needs about 10 GB more. The app downloads these for you when you ask.</p></div>
   <div><h3>Nothing else for websites</h3><p>Plain HTML, CSS and JavaScript run as they are. For Python projects install Python, for npm projects Node.js, and for the Git panel Git.</p></div>
 </section>
 
@@ -77,11 +79,11 @@
 <section class="wrap get" id="get">
   <h2>Get CC AI</h2>
   <p>For 64-bit Windows 11, or Windows 10 with the WebView2 runtime. It installs for your user only, without administrator rights, and updates itself.</p>
-  <a class="button" href="CC-AI-Setup-0.1.2.exe" download>Download for Windows</a>
-  <p class="small">Version 0.1.2, released 25 December 2026, 2.1 MB.</p>
-  <p class="notes">The AI can now use the page open in your own Edge or Chrome (turn on Windows apps), and play chess there against the computer.</p>
+  <a class="button" href="CC-AI-Setup-0.1.3.exe" download>Download for Windows</a>
+  <p class="small">Version 0.1.3, released 25 December 2026, 2.2 MB.</p>
+  <p class="notes">New Train page: teach a small model from your own examples, or make a tiny one from scratch. Fast training needs an NVIDIA GTX 16 or RTX card.</p>
   <p class="small">The installer is not signed with a certificate yet, so Windows warns that it does not know the publisher. You can check that your file is the right one with its SHA-256 checksum:</p>
-  <code>127ef7975acfca05b5cc23fc4261789f718d1d479d3c983155d30b637bc0a238</code>
+  <code>1814f3a0092a4ad48d83b3e932b4cb15e75980deb8552c40bf130833c0436f72</code>
 </section>
 </main>
 <footer class="wrap small">The models belong to their makers and come with their own licences.</footer>

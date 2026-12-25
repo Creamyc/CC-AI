@@ -2,7 +2,7 @@
 
 A free Windows app that runs AI models on your own PC. It works in your code, runs your website, draws pictures, reads your documents and uses your apps. No account, no usage limit.
 
-**[Download for Windows](https://creamyc.github.io/CC-AI/)** (version 0.1.2)
+**[Download for Windows](https://creamyc.github.io/CC-AI/)** (version 0.1.3)
 
 ## What you need
 
@@ -50,6 +50,7 @@ A plain website (HTML, CSS, JavaScript) runs in CC AI with nothing else installe
 
 - **Code**: reads and edits your project files, runs commands, tests its own changes, and every change can be undone.
 - **Websites**: runs them inside the app, reads the console and errors, clicks and types on the page, and with a model that can see pictures, looks at it too.
+- **Training**: teach a small Qwen3 model your way of answering from your own examples, or make a tiny AI from scratch. It needs an extra download of about 2.4 GB plus the model, and is quick only with an NVIDIA GTX 16 or RTX card (4 GB or more) and an up-to-date driver. Otherwise it runs on the processor.
 - **Your browser**: when you turn it on, it can use the page open in your own Edge or Chrome: read it, click, type and drag. It asks first for each site. It can also play chess there against the computer, with a built-in chess helper.
 - **Pictures**: draws them on your PC, also straight into your project, for example for a website.
 - **Models**: finds what fits your PC, downloads with one click, pause and resume, USB drives. Also models on another PC or an online service.
