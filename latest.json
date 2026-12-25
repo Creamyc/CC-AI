@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.3",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.3.exe",
-    "sha256":  "1814f3a0092a4ad48d83b3e932b4cb15e75980deb8552c40bf130833c0436f72",
-    "size":  2277376,
-    "notes":  "New Train page: teach a small model from your own examples, or make a tiny one from scratch. Fast training needs an NVIDIA GTX 16 or RTX card."
+    "version":  "0.1.4",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.4.exe",
+    "sha256":  "9ac1b3a6efa1954bb5e70d656bf44db9fcb6d49d5450b71271b33f6f64966ac0",
+    "size":  2285056,
+    "notes":  "Update notice with Update now or Later, choose which drive holds models, a Storage page with a limit, a warning when a chat gets full, and an optional desktop icon."
 }
