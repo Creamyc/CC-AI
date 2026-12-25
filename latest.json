@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.0",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.0.exe",
-    "sha256":  "e1c07f3acaa2c7030732675b7aab9abab7a03cabab1c156ae0a53711978cf701",
-    "size":  2124288,
-    "notes":  "First release"
+    "version":  "0.1.1",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.1.exe",
+    "sha256":  "3c5e321a32f16da4cc3c08c0b1338e8a49485c23d6613da3c1a7a94688f19613",
+    "size":  2140160,
+    "notes":  "The AI can draw pictures into your project, and run your website and read its console. Web pages open without Python."
 }

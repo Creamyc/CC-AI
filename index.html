@@ -12,15 +12,15 @@
 <body>
 <header class="top wrap">
   <b class="mark">CC AI</b>
-  <nav><a href="#does">What it does</a><a href="#safe">Safety</a><a href="#get">Download</a></nav>
+  <nav><a href="#does">What it does</a><a href="#need">What you need</a><a href="#safe">Safety</a><a href="#get">Download</a></nav>
 </header>
 <main>
 <section class="hero wrap">
   <div>
     <h1>AI that runs on your own PC</h1>
     <p class="lead">CC AI checks your hardware, downloads a model that fits and runs it on your machine. It works in your code, reads your documents and uses your apps. Free, with no usage limit.</p>
-    <a class="button" href="CC-AI-Setup-0.1.0.exe" download>Download for Windows</a>
-    <p class="small">Version 0.1.0, 2.0 MB. Models are separate downloads, from about 1 GB.</p>
+    <a class="button" href="CC-AI-Setup-0.1.1.exe" download>Download for Windows</a>
+    <p class="small">Version 0.1.1, 2.0 MB. Models are separate downloads, from about 1 GB.</p>
   </div>
   <form class="fit" id="fit" hidden aria-labelledby="fit-title">
     <h2 id="fit-title">What would run on your PC?</h2>
@@ -50,12 +50,21 @@
   <div><h3>Answers from your documents</h3><p>Add PDFs, Word files, slides, spreadsheets and notes. Answers show which passages they came from.</p></div>
   <div><h3>Repeats what you show it</h3><p>Do a task once in the browser or in a program, and it can do it again. It asks you to fill in passwords yourself.</p></div>
   <div><h3>Uses a browser and your programs</h3><p>Searches and reads in its own Chrome or Edge window, and can use other Windows programs. Both are off until you turn them on.</p></div>
-  <div><h3>Listens, speaks and draws</h3><p>Talk instead of typing, have answers read aloud, and make pictures with an image model. All of it runs on your PC.</p></div>
+  <div><h3>Runs your website</h3><p>Opens it inside the app, reads its console and errors, clicks and types on it, and fixes what is wrong.</p></div>
+  <div><h3>Listens, speaks and draws</h3><p>Talk instead of typing, have answers read aloud, and make pictures with an image model, also straight into your project. All of it runs on your PC.</p></div>
   <div><h3>Reaches your phone</h3><p>Chat with the model on your PC from your phone on the same home network, after typing a code the PC shows you.</p></div>
   <div><h3>Finds models for you</h3><p>Search Hugging Face and download with one click, or connect a model that runs on another PC.</p></div>
 </section>
 
 <figure class="shot wrap"><img src="shots/documents.png" width="1264" height="808" alt="The Documents page of CC AI with a few added notes" loading="lazy"></figure>
+
+<section class="wrap rows" id="need">
+  <h2>What you need</h2>
+  <div><h3>A Windows PC</h3><p>Windows 10 or 11, 64-bit, with at least 8 GB of memory. 16 GB or more is better. Windows 10 also needs Microsoft's WebView2 runtime, which usually comes with Edge.</p></div>
+  <div><h3>A graphics card helps</h3><p>It runs without one, only slower. One with 8 GB or more, from NVIDIA, AMD or Intel, is fast.</p></div>
+  <div><h3>Disk space</h3><p>5 GB at least. A model takes about 1 to 50 GB, picture making 1.8 GB and voice typing 160 MB. The app downloads these for you when you ask.</p></div>
+  <div><h3>Nothing else for websites</h3><p>Plain HTML, CSS and JavaScript run as they are. For Python projects install Python, for npm projects Node.js, and for the Git panel Git.</p></div>
+</section>
 
 <section class="wrap rows" id="safe">
   <h2>What it will not do</h2>
@@ -68,11 +77,11 @@
 <section class="wrap get" id="get">
   <h2>Get CC AI</h2>
   <p>For 64-bit Windows 11, or Windows 10 with the WebView2 runtime. It installs for your user only, without administrator rights, and updates itself.</p>
-  <a class="button" href="CC-AI-Setup-0.1.0.exe" download>Download for Windows</a>
-  <p class="small">Version 0.1.0, released 25 December 2026, 2.0 MB.</p>
-  <p class="notes">First release</p>
+  <a class="button" href="CC-AI-Setup-0.1.1.exe" download>Download for Windows</a>
+  <p class="small">Version 0.1.1, released 25 December 2026, 2.0 MB.</p>
+  <p class="notes">The AI can draw pictures into your project, and run your website and read its console. Web pages open without Python.</p>
   <p class="small">The installer is not signed with a certificate yet, so Windows warns that it does not know the publisher. You can check that your file is the right one with its SHA-256 checksum:</p>
-  <code>e1c07f3acaa2c7030732675b7aab9abab7a03cabab1c156ae0a53711978cf701</code>
+  <code>3c5e321a32f16da4cc3c08c0b1338e8a49485c23d6613da3c1a7a94688f19613</code>
 </section>
 </main>
 <footer class="wrap small">The models belong to their makers and come with their own licences.</footer>
