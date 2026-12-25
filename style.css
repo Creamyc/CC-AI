@@ -1,0 +1,61 @@
+/* The app's Midnight theme, on a page. Every font ships with Windows. */
+:root {
+  --base: #090c13; --panel: #151b28; --raise: #1c2434; --line: #2a344a;
+  --ink: #e7ecf6; --soft: #96a3bb; --accent: #a3c0f7; --accent-ink: #0c1730;
+  --title: Bahnschrift, 'Segoe UI', system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--base); color: var(--ink); font: 17px/1.6 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif; }
+.wrap { width: min(1100px, 100% - 40px); margin-inline: auto; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+h1, h2, h3, .mark, .model { font-family: var(--title); line-height: 1.15; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); font-stretch: 85%; font-weight: 600; text-wrap: balance; }
+h2 { font-size: 1.9rem; font-weight: 600; }
+h3 { font-size: 1.2rem; font-weight: 600; }
+.small { font-size: .875rem; color: var(--soft); }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 22px; }
+.mark { font-size: 1.3rem; }
+nav { display: flex; gap: 22px; }
+nav a { color: var(--soft); text-decoration: none; }
+nav a:hover { color: var(--ink); }
+
+.hero { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; padding-block: 56px 72px; }
+.lead { font-size: 1.15rem; color: var(--soft); max-width: 36em; margin-block: 20px 28px; }
+.button { display: inline-block; background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none; padding: 13px 26px; border-radius: 10px; margin-bottom: 10px; }
+.button:hover { filter: brightness(1.08); }
+
+.fit { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: grid; gap: 14px; }
+.fit[hidden] { display: none; }
+.fit h2 { font-size: 1.35rem; }
+.fit label { display: grid; gap: 4px; font-size: .875rem; color: var(--soft); }
+.fit select { font: inherit; color: var(--ink); background: var(--raise); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.model { font-size: 2rem; font-weight: 600; margin-top: 8px; }
+.meter { height: 16px; border-radius: 8px; background: var(--raise); overflow: hidden; margin-block: 10px 6px; }
+.meter i { display: block; height: 100%; width: 0; border-radius: 8px; background: linear-gradient(90deg, #4a5fc9, #a3c0f7, #6fc3c9); transition: width .7s cubic-bezier(.2, .8, .2, 1); }
+
+.shot { margin-bottom: 88px; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 30px 80px -40px #000; }
+
+.rows { margin-bottom: 72px; }
+.rows h2 { margin-bottom: 18px; }
+.rows > div { display: grid; grid-template-columns: 300px 1fr; gap: 24px; padding-block: 22px; border-top: 1px solid var(--line); }
+.rows p { color: var(--soft); max-width: 38em; }
+.rows > p.small { border-top: 1px solid var(--line); padding-top: 18px; max-width: none; }
+
+.get { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 36px; display: grid; gap: 14px; justify-items: start; }
+.get p { max-width: 40em; }
+.get .button { margin: 6px 0 0; }
+.notes { white-space: pre-line; border-left: 3px solid var(--accent); padding-left: 14px; }
+code { font: .85rem 'Cascadia Mono', Consolas, monospace; overflow-wrap: anywhere; background: var(--raise); padding: 8px 12px; border-radius: 8px; max-width: 100%; }
+footer { padding-block: 40px; }
+
+@media (max-width: 820px) {
+  .hero { grid-template-columns: 1fr; gap: 40px; padding-block: 24px 48px; }
+  .rows > div { grid-template-columns: 1fr; gap: 6px; }
+  .shot { margin-bottom: 56px; }
+  .get { padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .meter i { transition: none; } }

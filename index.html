@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<meta name="description" content="A free Windows app that runs AI models on your own PC and works in your code, documents and apps.">
+<title>CC AI: AI that runs on your own PC</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="page.js"></script>
+</head>
+<body>
+<header class="top wrap">
+  <b class="mark">CC AI</b>
+  <nav><a href="#does">What it does</a><a href="#safe">Safety</a><a href="#get">Download</a></nav>
+</header>
+<main>
+<section class="hero wrap">
+  <div>
+    <h1>AI that runs on your own PC</h1>
+    <p class="lead">CC AI checks your hardware, downloads a model that fits and runs it on your machine. It works in your code, reads your documents and uses your apps. Free, with no usage limit.</p>
+    <a class="button" href="CC-AI-Setup-0.1.0.exe" download>Download for Windows</a>
+    <p class="small">Version 0.1.0, 2.0 MB. Models are separate downloads, from about 1 GB.</p>
+  </div>
+  <form class="fit" id="fit" hidden aria-labelledby="fit-title">
+    <h2 id="fit-title">What would run on your PC?</h2>
+    <label>Graphics card memory
+      <select name="vram">
+        <option value="0">No graphics card</option><option value="4">4 GB</option><option value="6">6 GB</option><option value="8" selected>8 GB</option><option value="12">12 GB</option><option value="16">16 GB</option><option value="24">24 GB</option>
+      </select></label>
+    <label>System memory
+      <select name="ram">
+        <option value="8">8 GB</option><option value="16" selected>16 GB</option><option value="32">32 GB</option><option value="64">64 GB</option><option value="128">128 GB</option>
+      </select></label>
+    <div aria-live="polite">
+      <p class="model" id="model"></p>
+      <div class="meter"><i id="fill"></i></div>
+      <p class="small" id="numbers"></p>
+      <p id="verdict"></p>
+    </div>
+    <p class="small">The app reads your real hardware and picks by itself.</p>
+  </form>
+</section>
+
+<figure class="shot wrap"><img src="shots/work.png" width="1264" height="808" alt="CC AI after fixing a bug: the chat shows the files it read and changed, next to the changes themselves"></figure>
+
+<section class="wrap rows" id="does">
+  <h2>What it does</h2>
+  <div><h3>Works in your code</h3><p>Reads and edits the files in your project, runs your tests, and keeps going until they pass. Every change can be looked over and taken back.</p></div>
+  <div><h3>Answers from your documents</h3><p>Add PDFs, Word files, slides, spreadsheets and notes. Answers show which passages they came from.</p></div>
+  <div><h3>Repeats what you show it</h3><p>Do a task once in the browser or in a program, and it can do it again. It asks you to fill in passwords yourself.</p></div>
+  <div><h3>Uses a browser and your programs</h3><p>Searches and reads in its own Chrome or Edge window, and can use other Windows programs. Both are off until you turn them on.</p></div>
+  <div><h3>Listens, speaks and draws</h3><p>Talk instead of typing, have answers read aloud, and make pictures with an image model. All of it runs on your PC.</p></div>
+  <div><h3>Reaches your phone</h3><p>Chat with the model on your PC from your phone on the same home network, after typing a code the PC shows you.</p></div>
+  <div><h3>Finds models for you</h3><p>Search Hugging Face and download with one click, or connect a model that runs on another PC.</p></div>
+</section>
+
+<figure class="shot wrap"><img src="shots/documents.png" width="1264" height="808" alt="The Documents page of CC AI with a few added notes" loading="lazy"></figure>
+
+<section class="wrap rows" id="safe">
+  <h2>What it will not do</h2>
+  <div><h3>Leave your project</h3><p>Its file tools only write inside the folder you opened. Commands run on a copy of it, with very few rights.</p></div>
+  <div><h3>Spend or send without asking</h3><p>Buttons that buy, send, post or delete are asked about every time, also when the other questions are switched off. They are recognised by their names, so an unusually named button can be missed.</p></div>
+  <div><h3>Type your passwords</h3><p>Passwords, codes and card numbers are yours to type.</p></div>
+  <p class="small">No safety net is complete. Code the AI wrote has your full rights once you start it yourself.</p>
+</section>
+
+<section class="wrap get" id="get">
+  <h2>Get CC AI</h2>
+  <p>For 64-bit Windows 11, or Windows 10 with the WebView2 runtime. It installs for your user only, without administrator rights, and updates itself.</p>
+  <a class="button" href="CC-AI-Setup-0.1.0.exe" download>Download for Windows</a>
+  <p class="small">Version 0.1.0, released 25 December 2026, 2.0 MB.</p>
+  <p class="notes">First release</p>
+  <p class="small">The installer is not signed with a certificate yet, so Windows warns that it does not know the publisher. You can check that your file is the right one with its SHA-256 checksum:</p>
+  <code>e1c07f3acaa2c7030732675b7aab9abab7a03cabab1c156ae0a53711978cf701</code>
+</section>
+</main>
+<footer class="wrap small">The models belong to their makers and come with their own licences.</footer>
+</body>
+</html>
