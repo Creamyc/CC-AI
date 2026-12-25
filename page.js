@@ -20,7 +20,8 @@ requestAnimationFrame(() => requestAnimationFrame(show));
 // The download count. GitHub counts every download of an installer attached to a release,
 // so the buttons point there once the release of this version exists. Updates that the
 // app fetches by itself come from this site and are not counted.
-const buttons = [...document.querySelectorAll('.dl')], file = buttons[0].getAttribute('href');
+const buttons = [...document.querySelectorAll('.dl')], file = buttons[0].getAttribute('href').split('/').pop();
+const SHOW_FROM = 10;  // a very small number says little, so it stays hidden until then
 async function count() {
   if (document.hidden) return;
   try {
@@ -31,9 +32,9 @@ async function count() {
     if (mine) for (const b of buttons) b.href = mine.browser_download_url;
     const total = assets.reduce((n, a) => n + a.download_count, 0);
     for (const p of document.querySelectorAll('.count')) {
-      p.hidden = !total;
+      p.hidden = total < SHOW_FROM;
       p.querySelector('b').textContent = total.toLocaleString('en');
-      p.querySelector('.word').textContent = total === 1 ? 'download' : 'downloads';
+      p.querySelector('.word').textContent = 'downloads';
     }
   } catch { /* offline: the page works without the number */ }
 }
