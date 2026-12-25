@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.1",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.1.exe",
-    "sha256":  "3c5e321a32f16da4cc3c08c0b1338e8a49485c23d6613da3c1a7a94688f19613",
-    "size":  2140160,
-    "notes":  "The AI can draw pictures into your project, and run your website and read its console. Web pages open without Python."
+    "version":  "0.1.2",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.2.exe",
+    "sha256":  "127ef7975acfca05b5cc23fc4261789f718d1d479d3c983155d30b637bc0a238",
+    "size":  2171904,
+    "notes":  "The AI can now use the page open in your own Edge or Chrome (turn on Windows apps), and play chess there against the computer."
 }
