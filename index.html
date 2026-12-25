@@ -6,13 +6,21 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com">
 <meta name="description" content="A free Windows app that runs AI models on your own PC and works in your code, documents and apps.">
 <title>CC AI: AI that runs on your own PC</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#090c13">
+<link rel="canonical" href="https://ccai.cre4am.uk/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CC AI: AI that runs on your own PC">
+<meta property="og:description" content="A free Windows app that runs AI models on your own PC. No account, no usage limit.">
+<meta property="og:url" content="https://ccai.cre4am.uk/">
+<meta property="og:image" content="https://ccai.cre4am.uk/shots/work.png">
 <link rel="stylesheet" href="style.css">
 <script type="module" src="page.js"></script>
 </head>
 <body>
 <header class="top wrap">
-  <b class="mark">CC AI</b>
-  <nav><a href="#install">Install</a><a href="#does">What it does</a><a href="#need">What you need</a><a href="#questions">Questions</a><a href="#get">Download</a></nav>
+  <a class="mark" href="./"><img src="logo.svg" width="24" height="24" alt="">CC AI</a>
+  <nav aria-label="This page"><a href="#does">Features</a><a href="#install">Install</a><a href="#trust">Safety</a><a href="#questions">Questions</a><a class="nav-get" href="#get">Download</a></nav>
 </header>
 <main>
 <section class="hero wrap">
@@ -21,7 +29,8 @@
     <p class="lead">CC AI checks your hardware, downloads a model that fits and runs it on your machine. It works in your code, reads your documents and uses your apps. Free, with no usage limit.</p>
     <a class="button dl" href="CC-AI-Setup-0.1.5.exe" download>Download for Windows</a>
     <p class="count" hidden><span class="live" aria-hidden="true"></span><span><b></b> <span class="word"></span></span></p>
-    <p class="small">Version 0.1.5, 2.2 MB. Models are separate downloads, from about 1 GB.</p>
+    <p class="small">Version 0.1.5 for Windows 10 and 11, 2.2 MB. Models are separate downloads, from about 1 GB.</p>
+    <ul class="facts"><li>No account or subscription</li><li>No ads or usage tracking</li><li>Installs without administrator rights</li></ul>
   </div>
   <form class="fit" id="fit" hidden aria-labelledby="fit-title">
     <h2 id="fit-title">What would run on your PC?</h2>
@@ -49,7 +58,7 @@
   <h2>Up and running in three steps</h2>
   <ol class="steps">
     <li><h3>Download and open it</h3><p>Run the file once. After that you open CC AI from its icon or the Start menu.</p></li>
-    <li><h3>Let it past Windows</h3><p>The installer is not signed yet, so Windows may say it protected your PC. If you got the file from this page, choose <b>More info</b>, then <b>Run anyway</b>.</p></li>
+    <li><h3>Confirm it in Windows</h3><p>CC AI has no code signing certificate yet, so Windows may show a blue notice. After <a href="#trust">checking your file</a>, choose <b>More info</b>, then <b>Run anyway</b>.</p></li>
     <li><h3>Take the model it suggests</h3><p>CC AI reads your hardware and picks one that fits. Press <b>Download and run</b> and start typing.</p></li>
   </ol>
 </section>
@@ -95,6 +104,15 @@
   <p class="small">No safety net is complete. Code the AI wrote has your full rights once you start it yourself.</p>
 </section>
 
+<section class="wrap rows" id="trust">
+  <h2>Is it safe to install?</h2>
+  <div><h3>Why Windows warns</h3><p>Windows shows its notice for programs without a paid certificate from a known publisher, which CC AI does not have yet. The notice does not mean a virus was found, and it does not prove the file is harmless either.</p></div>
+  <div><h3>Where the file comes from</h3><p>The download buttons fetch it from this project's <a href="https://github.com/Creamyc/CC-AI/releases">releases on GitHub</a>. Do not run a copy someone sends you from anywhere else.</p></div>
+  <div><h3>Check your file</h3><div><p>Open PowerShell and run:</p><code>Get-FileHash "$HOME\Downloads\CC-AI-Setup-0.1.5.exe"</code><p>The result should be this, in capitals or not:</p><code>a5cbef780f3bc5e73bbb1967b8db0df3cbf1f1e4c18ed548690ca919f14261c0</code></div></div>
+  <div><h3>Updates are signed</h3><p>The app checks a signature on every update and refuses one that was not signed with the maker's key.</p></div>
+  <div><h3>Your data</h3><p>Chats and documents are kept on your PC. The <a href="privacy.html">privacy page</a> lists what goes over the internet, and when.</p></div>
+</section>
+
 <section class="wrap faq" id="questions">
   <h2>Questions</h2>
   <details><summary>Is it really free?</summary><p>Yes. The model runs on your own PC, so there is no account, no subscription and no message limit.</p></details>
@@ -111,10 +129,17 @@
   <p class="count" hidden><span class="live" aria-hidden="true"></span><span><b></b> <span class="word"></span></span></p>
   <p class="small">Version 0.1.5, released 25 December 2026, 2.2 MB.</p>
   <p class="notes">Fixes a blank square in the title bar. The download page is new.</p>
-  <p class="small">The installer is not signed with a certificate yet, so Windows warns that it does not know the publisher. You can check that your file is the right one with its SHA-256 checksum:</p>
-  <code>a5cbef780f3bc5e73bbb1967b8db0df3cbf1f1e4c18ed548690ca919f14261c0</code>
+  <p class="small"><a href="#trust">Check your file and read about the Windows notice</a></p>
 </section>
 </main>
-<footer class="wrap small">The models belong to their makers and come with their own licences.</footer>
+<footer class="foot">
+  <div class="wrap">
+    <div><a class="mark" href="./"><img src="logo.svg" width="22" height="22" alt="">CC AI</a><p class="small">Made and published by Creamyc.</p></div>
+    <nav aria-label="The app"><h2>The app</h2><a href="./#get">Download</a><a href="https://github.com/Creamyc/CC-AI/releases">Release notes</a><a href="./#need">What you need</a></nav>
+    <nav aria-label="Help and trust"><h2>Help and trust</h2><a href="./#trust">Is it safe to install?</a><a href="privacy.html">Privacy</a><a href="https://github.com/Creamyc/CC-AI/issues">Report a problem</a></nav>
+    <nav aria-label="Who makes it"><h2>Who makes it</h2><a href="https://github.com/Creamyc">Creamyc on GitHub</a><a href="https://cre4am.uk">cre4am.uk</a></nav>
+  </div>
+  <p class="wrap small">AI models belong to their makers and come with their own licences. CC AI can make mistakes, so check what matters.</p>
+</footer>
 </body>
 </html>
