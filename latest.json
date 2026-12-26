@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.7",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.7.exe",
-    "sha256":  "8f00234a1e139e610dbb8e79034fcdff59dcd6b126a5ea3ef516e23ea134a33c",
-    "size":  2527744,
-    "notes":  "New: a Help page. Send suggestions and bug reports from the app; error reports only if you say yes. Phone access with a QR code and clear reasons when it cannot connect. Settings grouped with search. The website check finds broken pictures and overlapping parts. Models can use the picture maker for sites. Layout fixes."
+    "version":  "0.1.8",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.8.exe",
+    "sha256":  "18d3e30f54663009e89732ed0ae5aa7581098faa2c0781578e7cce6b597558f7",
+    "size":  3127296,
+    "notes":  "One setup file (CCSetup.exe) that always installs the newest version, in a folder you choose. New Update.exe and Uninstall.exe. Better error reports, and the bug report window no longer hides the Send button."
 }

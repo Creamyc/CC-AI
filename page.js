@@ -27,7 +27,7 @@ async function count() {
   try {
     const reply = await fetch('https://api.github.com/repos/Creamyc/CC-AI/releases?per_page=100', { headers: { accept: 'application/vnd.github+json' } });
     if (!reply.ok) return;  // asked too often, or GitHub is down: keep what is shown
-    const assets = (await reply.json()).flatMap(r => r.assets).filter(a => /^CC-AI-Setup-[\d.]+\.exe$/.test(a.name));
+    const assets = (await reply.json()).flatMap(r => r.assets).filter(a => /^(CC-AI-Setup-[\d.]+|CCSetup)\.exe$/.test(a.name));
     const mine = assets.find(a => a.name === file);
     if (mine) for (const b of buttons) b.href = mine.browser_download_url;
     const total = assets.reduce((n, a) => n + a.download_count, 0);

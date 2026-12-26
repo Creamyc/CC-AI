@@ -2,7 +2,7 @@
 
 > CC AI is a free Windows app that runs AI models on your own PC. It works in your code, reads your documents, makes pictures and talks. No account, no subscription, no usage limit. Made and published by Creamyc.
 
-Current version: 0.1.7. Website and download: https://ccai.cre4am.uk/
+Current version: 0.1.8. Website and download: https://ccai.cre4am.uk/
 
 ## What it does
 

@@ -2,7 +2,11 @@
 
 A free Windows app that runs AI models on your own PC. It works in your code, runs your website, draws pictures, reads your documents and uses your apps. No account, no usage limit.
 
-**[Download for Windows](https://ccai.cre4am.uk/)** (version 0.1.7)
+**[Download for Windows](https://ccai.cre4am.uk/)** (version 0.1.8)
+
+## Install
+
+Download `CCSetup.exe` and run it. It installs the newest version into the folder you choose, with `Update.exe` and `Uninstall.exe` next to the app.
 
 ## What you need
 
