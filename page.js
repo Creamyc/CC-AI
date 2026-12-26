@@ -38,6 +38,20 @@ async function count() {
     }
   } catch { /* offline: the page works without the number */ }
 }
+// The maker's own count: one press of Download, at most once in 3 hours from this browser.
+// Only "one more" is sent. The time is kept here in the browser and never leaves it.
+function started() {
+  if (navigator.webdriver || !/^(ccai\.cre4am\.uk|creamyc\.github\.io)$/.test(location.hostname)) return;
+  try {
+    if (Date.now() - (+localStorage.getItem('downloaded') || 0) < 3 * 3600e3) return;
+    localStorage.setItem('downloaded', Date.now());
+  } catch { /* storage is turned off: it is counted each time */ }
+  navigator.sendBeacon('https://ccai-api.cre4am.uk/v1/download');
+}
+for (const b of buttons) {
+  b.addEventListener('click', started);
+  b.addEventListener('auxclick', e => { if (e.button === 1) started(); });
+}
 count();
 // GitHub allows 60 questions an hour, so every other minute is plenty.
 setInterval(count, 120e3);
