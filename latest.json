@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.9",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.9.exe",
-    "sha256":  "c7526be127bcf0c974126b764d62c7863baa732e41431af2774d318baa169144",
-    "size":  3357696,
-    "notes":  "A new setup window. Run it again to update, repair, move or uninstall CC AI. It also checks that the setup is the original file."
+    "version":  "0.1.10",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.10.exe",
+    "sha256":  "7bcd67e4c9cee1978d0024e6051012d126aa071a88709b56306242f5f0da2af7",
+    "size":  3363328,
+    "notes":  "Fixes: changing the language no longer loses the running model or open project, moving CC AI back to an earlier folder works, and several layout faults are fixed."
 }
