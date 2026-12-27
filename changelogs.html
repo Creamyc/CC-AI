@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<meta name="description" content="What changed in each version of CC AI, the local AI app for Windows.">
+<title>Changelog: CC AI, a local AI app for Windows</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="icon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#a3c0f7">
+<link rel="canonical" href="https://ccai.cre4am.uk/changelogs">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="mark" href="./"><img src="logo.svg" width="24" height="24" alt="">CC AI</a>
+  <nav><a href="./">Back to the app's page</a></nav>
+</header>
+<main class="wrap doc log">
+  <h1>Changelog</h1>
+  <p>Changes in each version of CC AI. Installed copies update themselves; the newest setup file is on the <a href="./#get">download page</a>.</p>
+
+  <section>
+    <h2>0.1.13</h2>
+    <p class="small">27 December 2026</p>
+    <h3>Added</h3>
+    <ul>
+      <li>Ten more models: Granite 4.2 (3B, 8B, 30B), GLM 4.7 Flash, StarCoder2 15B, Hermes 4 (14B), Hermes 4.3 (36B), Dolphin 3.0 (3B, 8B) and Dolphin Mistral 24B Venice. Dolphin and Hermes refuse fewer requests and are labelled as such.</li>
+      <li>Filters on the Models page for coding, tool use, picture reading, fewer refusals and minimum size.</li>
+      <li>Pictures and Voice tabs on the Models page, with DreamShaper 8 and three more Whisper speech models.</li>
+      <li>A "Talk with it" setting that sends what you say and reads the answer aloud.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+      <li>Voice typing no longer takes a very long time while a chat model is loaded.</li>
+      <li>The list of speaking voices could appear empty.</li>
+      <li>Typing /image to make a picture did nothing.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.12</h2>
+    <p class="small">27 December 2026</p>
+    <h3>Added</h3>
+    <ul>
+      <li>Code is shown while the model is writing it.</li>
+      <li>A guided screen for connecting a model on another PC or an online service.</li>
+    </ul>
+    <h3>Improved</h3>
+    <ul>
+      <li>Faster answers on graphics cards with little memory to spare.</li>
+      <li>The precision of the conversation memory is now chosen automatically.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+      <li>On the phone page, the message box grows as you type.</li>
+      <li>A message is no longer lost when the phone has been signed out.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.11</h2>
+    <p class="small">27 December 2026</p>
+    <h3>Added</h3>
+    <ul>
+      <li>With no folder open, CC AI creates one for a new project, writes the files there and runs them.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+      <li>Writing into an empty folder.</li>
+      <li>Very long steps are now stopped and split.</li>
+      <li>The preview can click elements created by scripts.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.10</h2>
+    <p class="small">26 December 2026</p>
+    <h3>Fixed</h3>
+    <ul>
+      <li>Changing the language no longer loses the running model or the open project.</li>
+      <li>CC AI can be moved back to a folder it was installed in before.</li>
+      <li>Several layout faults.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.9</h2>
+    <p class="small">26 December 2026</p>
+    <h3>Improved</h3>
+    <ul>
+      <li>New setup window. Run it again to update, repair, move or uninstall.</li>
+      <li>Setup checks that it is the original file.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.8</h2>
+    <p class="small">26 December 2026</p>
+    <h3>Added</h3>
+    <ul>
+      <li>One setup file that installs the newest version in a folder you choose.</li>
+      <li>Separate update and uninstall programs.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+      <li>The bug report window no longer hides the Send button.</li>
+      <li>Error reports carry more useful detail.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.7</h2>
+    <p class="small">26 December 2026</p>
+    <h3>Added</h3>
+    <ul>
+      <li>Help page.</li>
+      <li>Suggestions and bug reports from inside the app. Error reports are sent only if you agree.</li>
+      <li>Phone access by QR code, with clear reasons when a phone cannot connect.</li>
+      <li>Models can use the picture maker for websites.</li>
+    </ul>
+    <h3>Improved</h3>
+    <ul>
+      <li>Settings are grouped and searchable.</li>
+      <li>The website check finds broken pictures and overlapping parts.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.6</h2>
+    <p class="small">25 December 2026</p>
+    <h3>Added</h3>
+    <ul>
+      <li>A "Never allow" list for files, commands and websites.</li>
+      <li>Six more models: gpt-oss, Mistral and Phi.</li>
+      <li>Every model shows what it is known to refuse or restrict.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.5</h2>
+    <p class="small">25 December 2026</p>
+    <h3>Fixed</h3>
+    <ul>
+      <li>A blank square in the title bar.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.4</h2>
+    <p class="small">25 December 2026</p>
+    <h3>Added</h3>
+    <ul>
+      <li>Update notice with a choice to update now or later.</li>
+      <li>Choice of the drive that holds models, and a Storage page with a size limit.</li>
+      <li>A warning when a conversation is nearly full.</li>
+      <li>Optional desktop icon.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.3</h2>
+    <p class="small">25 December 2026</p>
+    <h3>Added</h3>
+    <ul>
+      <li>Train page: teach a small model from your own examples, or make a tiny one from scratch. Fast training needs an NVIDIA GTX 16 series or RTX card.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.2</h2>
+    <p class="small">25 December 2026</p>
+    <h3>Added</h3>
+    <ul>
+      <li>The model can work with a page that is open in your own Edge or Chrome, when Windows apps are turned on.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.1</h2>
+    <p class="small">25 December 2026</p>
+    <h3>Added</h3>
+    <ul>
+      <li>Pictures can be drawn straight into a project.</li>
+      <li>The model can run your website and read its console.</li>
+      <li>Web pages open without Python.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>0.1.0</h2>
+    <p class="small">25 December 2026</p>
+    <p>First release.</p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div><a class="mark" href="./"><img src="logo.svg" width="22" height="22" alt="">CC AI</a><p class="small">Made and published by Creamyc.</p></div>
+    <nav aria-label="The app"><h2>The app</h2><a href="./#get">Download</a><a href="changelogs">Changelog</a><a href="./#need">What you need</a></nav>
+    <nav aria-label="Help and trust"><h2>Help and trust</h2><a href="./#trust">Is it safe to install?</a><a href="help.html">Help and guides</a><a href="privacy.html">Privacy</a><a href="https://github.com/Creamyc/CC-AI/issues">Report a problem</a></nav>
+    <nav aria-label="Who makes it"><h2>Who makes it</h2><a href="https://github.com/Creamyc">Creamyc on GitHub</a><a href="https://cre4am.uk">cre4am.uk</a></nav>
+  </div>
+  <p class="wrap small">AI models belong to their makers and come with their own licences. CC AI can make mistakes, so check what matters.</p>
+</footer>
+</body>
+</html>

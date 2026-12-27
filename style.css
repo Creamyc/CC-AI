@@ -88,6 +88,8 @@ code { font: .85rem 'Cascadia Mono', Consolas, monospace; overflow-wrap: anywher
 .doc p, .doc li { color: var(--soft); }
 .doc p + p, .doc ul + p { margin-top: 12px; }
 .doc ul { padding-left: 20px; display: grid; gap: 8px; }
+.log section { border-top: 1px solid var(--line); margin-top: 30px; }
+.log section h2 { margin-block: 26px 2px; } .log h3 { margin-block: 18px 8px; font-size: 1.05rem; }
 .doc b { color: var(--ink); }
 
 .foot { border-top: 1px solid var(--line); padding-block: 44px 32px; margin-top: 72px; }

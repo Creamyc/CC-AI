@@ -2,7 +2,7 @@
 
 > CC AI is a free Windows app that runs AI models on your own PC. It works in your code, reads your documents, makes pictures and talks. No account, no subscription, no usage limit. Made and published by Creamyc.
 
-Current version: 0.1.12. Website and download: https://ccai.cre4am.uk/
+Current version: 0.1.13. Website and download: https://ccai.cre4am.uk/
 
 ## What it does
 
@@ -35,6 +35,7 @@ Current version: 0.1.12. Website and download: https://ccai.cre4am.uk/
 - [Download and install](https://ccai.cre4am.uk/#get): the installer, installs without administrator rights
 - [Is it safe to install?](https://ccai.cre4am.uk/#trust): checksum and why Windows warns
 - [Help and guides](https://ccai.cre4am.uk/help.html): setting up, phone access, pictures, common problems
+- [Changelog](https://ccai.cre4am.uk/changelogs): what changed in each version
 - [Privacy](https://ccai.cre4am.uk/privacy.html): what is sent over the internet, and when
 - [Release notes](https://github.com/Creamyc/CC-AI/releases)
 - [Report a problem](https://github.com/Creamyc/CC-AI/issues)
