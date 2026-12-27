@@ -81,10 +81,24 @@ export function budget(hw) {
   return { vram: cap(Math.max(0, hw.vram - 0.8), l.vram, -1), ram: cap(Math.max(hw.ram - 8, hw.ram * 0.5), l.ram, 0) };
 }
 
+/** What the model itself needs on the card. The picture reader only goes along when there is room: the app makes the same choice. */
+function onCard(model, quant, hw) {
+  const bare = model.quants[quant] / GIB, eyes = state.installed[model.id]?.eyes ? (model.eyes || 0) / GIB : 0;
+  return bare + eyes + 2.93 > hw.vram ? bare : bare + eyes;
+}
+
+/** How exactly the context is stored. Automatic: in half the space when that keeps the model on the graphics card. */
+export function precision(model, quant, ctxK, hw) {
+  const chosen = state.limits.contextType;
+  if (chosen !== 'auto') return chosen;
+  const weights = onCard(model, quant, hw), card = budget(hw).vram;
+  return weights < card && weights + Math.min(ctxK, model.ctx) * model.kv + 0.5 > card ? 'q8_0' : 'f16';
+}
+
 export function fit(model, quant, ctxK, hw) {
   const b = budget(hw);
-  const weights = (model.quants[quant] + (state.installed[model.id]?.eyes ? model.eyes || 0 : 0)) / GIB;
-  const context = Math.min(ctxK, model.ctx) * model.kv * ({ q8_0: 0.53, q4_0: 0.28 }[state.limits.contextType] || 1);
+  const weights = onCard(model, quant, hw);
+  const context = Math.min(ctxK, model.ctx) * model.kv * ({ q8_0: 0.53, q4_0: 0.28 }[precision(model, quant, ctxK, hw)] || 1);
   const total = weights + context + 0.5;
   const status = total <= b.vram ? 'gpu' : total <= b.vram + b.ram ? (b.vram ? 'split' : 'cpu') : 'no';
   return { weights, context, total, status, ...{ vramLimit: b.vram, ramLimit: b.ram } };
