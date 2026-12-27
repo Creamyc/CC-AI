@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.10",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.10.exe",
-    "sha256":  "7bcd67e4c9cee1978d0024e6051012d126aa071a88709b56306242f5f0da2af7",
-    "size":  3363328,
-    "notes":  "Fixes: changing the language no longer loses the running model or open project, moving CC AI back to an earlier folder works, and several layout faults are fixed."
+    "version":  "0.1.11",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.11.exe",
+    "sha256":  "e54b925ae8ff20f4c9e6df150eed5fa311e907b2112754c66b78cb40260c4e36",
+    "size":  3368448,
+    "notes":  "Ask it to build something with no folder open and it makes one, writes the files there and runs them. Writing into an empty folder works, very long steps are cut off, and the preview can click things made by scripts."
 }
