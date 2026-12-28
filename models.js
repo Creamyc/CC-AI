@@ -100,6 +100,11 @@ const LIMITS = {
   'dolphin3-3b': dolphin('dphn/Dolphin3.0-Llama3.2-3B'),
 };
 /** {tags, why, src?} for a model. A tag says what it tends to refuse or restrict. */
+/** One plain word about the limits for the list, and the license where it matters. The rest is in the details. */
+export function limitWords(m) {
+  const all = limits(m).tags, license = all.filter(t => /business|licen[cs]e/i.test(t)), other = all.filter(t => !license.includes(t));
+  return [other.includes('Refusals removed') ? 'Refusals removed' : other.every(t => t === SILENT || t === 'Not checked') ? 'Limits unknown' : 'Has limits', ...license];
+}
 export function limits(m) {
   if (LIMITS[m.id]) return LIMITS[m.id];
   if (/abliterat|uncensor|heretic|derestrict/i.test(m.repo || m.name)) return { tags: ['Refusals removed'], why: 'Its name says the refusals were taken out. It may give dangerous or wrong answers with confidence. We have not checked it.' };

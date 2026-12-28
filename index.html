@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="CC AI, AI that runs on your own PC, with the app fixing a bug">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "CC AI", "url": "https://ccai.cre4am.uk/"}, {"@type": "SoftwareApplication", "name": "CC AI", "url": "https://ccai.cre4am.uk/", "description": "Run AI models on your own PC. CC AI codes, reads documents, makes pictures and talks. Free for Windows 10 and 11, with no account and no usage limit.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "0.1.13", "downloadUrl": "https://ccai.cre4am.uk/#get", "image": "https://ccai.cre4am.uk/og.png", "screenshot": ["https://ccai.cre4am.uk/shots/work.png", "https://ccai.cre4am.uk/shots/documents.png", "https://ccai.cre4am.uk/shots/train.png"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Creamyc", "url": "https://github.com/Creamyc"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "CC AI", "url": "https://ccai.cre4am.uk/"}, {"@type": "SoftwareApplication", "name": "CC AI", "url": "https://ccai.cre4am.uk/", "description": "Run AI models on your own PC. CC AI codes, reads documents, makes pictures and talks. Free for Windows 10 and 11, with no account and no usage limit.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "0.2.0", "downloadUrl": "https://ccai.cre4am.uk/#get", "image": "https://ccai.cre4am.uk/og.png", "screenshot": ["https://ccai.cre4am.uk/shots/work.png", "https://ccai.cre4am.uk/shots/documents.png", "https://ccai.cre4am.uk/shots/train.png"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Creamyc", "url": "https://github.com/Creamyc"}}]}</script>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="page.js"></script>
 </head>
@@ -36,9 +36,9 @@
   <div>
     <h1>AI that runs on your own PC</h1>
     <p class="lead">CC AI checks your hardware, downloads a model that fits and runs it on your machine. It works in your code, reads your documents and uses your apps. Free, with no usage limit.</p>
-    <a class="button dl" href="https://github.com/Creamyc/CC-AI/releases/download/v0.1.13/CCSetup.exe" download>Download for Windows</a>
+    <a class="button dl" href="CCSetup.exe" download>Download for Windows</a>
     <p class="count" hidden><span class="live" aria-hidden="true"></span><span><b></b> <span class="word"></span></span></p>
-    <p class="small">Version 0.1.13 for Windows 10 and 11, 3.2 MB. Models are separate downloads, from about 1 GB.</p>
+    <p class="small">Version 0.2.0 for Windows 10 and 11, 3.3 MB. Models are separate downloads, from about 1 GB.</p>
     <ul class="facts"><li>No account or subscription</li><li>No ads or usage tracking</li><li>Installs without administrator rights</li></ul>
   </div>
   <form class="fit" id="fit" hidden aria-labelledby="fit-title">
@@ -123,7 +123,7 @@
   <h2>Is it safe to install?</h2>
   <div><h3>Why Windows warns</h3><p>Windows shows its notice for programs without a paid certificate from a known publisher, which CC AI does not have yet. The notice does not mean a virus was found, and it does not prove the file is harmless either.</p></div>
   <div><h3>Where the file comes from</h3><p>The download buttons fetch it from this project's <a href="https://github.com/Creamyc/CC-AI/releases">releases on GitHub</a>. Do not run a copy someone sends you from anywhere else.</p></div>
-  <div><h3>Check your file</h3><div><p>Open PowerShell and run:</p><code>Get-FileHash "$HOME\Downloads\CCSetup.exe"</code><p>The result should be this, in capitals or not:</p><code>3e3bad65c66e0a2abf3496981dc4a6d94ca42485e97172bbb70f7d5c15f940e6</code></div></div>
+  <div><h3>Check your file</h3><div><p>Open PowerShell and run:</p><code>Get-FileHash "$HOME\Downloads\CCSetup.exe"</code><p>The result should be this, in capitals or not:</p><code>facfdbdc50cc737cfaaa579b771a4f431cd30c8311baa55135fcca051fcfa34f</code></div></div>
   <div><h3>Updates are signed</h3><p>The app checks a signature on every update and refuses one that was not signed with the maker's key.</p></div>
   <div><h3>Your data</h3><p>Chats and documents are kept on your PC. The <a href="privacy.html">privacy page</a> lists what goes over the internet, and when.</p></div>
 </section>
@@ -142,10 +142,10 @@
 <section class="wrap get" id="get">
   <h2>Get CC AI</h2>
   <p>For 64-bit Windows 11, or Windows 10 with the WebView2 runtime. It installs for your user only, without administrator rights, and updates itself.</p>
-  <a class="button dl" href="https://github.com/Creamyc/CC-AI/releases/download/v0.1.13/CCSetup.exe" download>Download for Windows</a>
+  <a class="button dl" href="CCSetup.exe" download>Download for Windows</a>
   <p class="count" hidden><span class="live" aria-hidden="true"></span><span><b></b> <span class="word"></span></span></p>
-  <p class="small">Version 0.1.13, released 27 December 2026, 3.2 MB.</p>
-  <p class="notes">Ten more models with filters, Pictures and Voice tabs, Talk with it, faster voice typing, and a fix for /image doing nothing.</p>
+  <p class="small">Version 0.2.0, released 28 December 2026, 3.3 MB.</p>
+  <p class="notes">Find and replace, search inside project files, Put in a file, bring back deleted chats, zoom, a simpler side bar, more translations, and fixes for lost answers and narrow windows.</p>
   <p class="small"><a href="#trust">Check your file and read about the Windows notice</a></p>
 </section>
 </main>

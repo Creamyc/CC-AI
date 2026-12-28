@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.13",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.1.13.exe",
-    "sha256":  "3e3bad65c66e0a2abf3496981dc4a6d94ca42485e97172bbb70f7d5c15f940e6",
-    "size":  3380224,
-    "notes":  "Ten more models with filters, Pictures and Voice tabs, Talk with it, faster voice typing, and a fix for /image doing nothing."
+    "version":  "0.2.0",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.2.0.exe",
+    "sha256":  "facfdbdc50cc737cfaaa579b771a4f431cd30c8311baa55135fcca051fcfa34f",
+    "size":  3505152,
+    "notes":  "Find and replace, search inside project files, Put in a file, bring back deleted chats, zoom, a simpler side bar, more translations, and fixes for lost answers and narrow windows."
 }
