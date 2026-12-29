@@ -1,7 +1,7 @@
 {
-    "version":  "0.3.1",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.3.1.exe",
-    "sha256":  "6da3cf0a865f427707de91002c24fd6de7a9f4558f2cafcb38d9f6de745ce7dd",
-    "size":  4401152,
-    "notes":  "Fixes the VCRUNTIME140.dll was not found error that stopped the model from starting on some PCs."
+    "version":  "0.3.2",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.3.2.exe",
+    "sha256":  "2e6f32ef4f61b72228bb9c1859a124ac7fed9c38eddb8de70489640e2d66da28",
+    "size":  4403712,
+    "notes":  "Fixes chats moving between projects. Each chat now keeps its project, and you can move one with Move to project."
 }
