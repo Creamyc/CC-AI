@@ -1,7 +1,7 @@
 {
-    "version":  "0.3.2",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.3.2.exe",
-    "sha256":  "2e6f32ef4f61b72228bb9c1859a124ac7fed9c38eddb8de70489640e2d66da28",
-    "size":  4403712,
-    "notes":  "Fixes chats moving between projects. Each chat now keeps its project, and you can move one with Move to project."
+    "version":  "0.4.0",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.4.0.exe",
+    "sha256":  "cd7aaf883f190c8d096e8edf7fedbfc106fffe0a37361a17b3be676c30191c58",
+    "size":  4411904,
+    "notes":  "Read other chats while one answers, programs keep running per project, manage projects in the side bar, and clearer messages when a model cannot start."
 }
