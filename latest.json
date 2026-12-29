@@ -1,7 +1,7 @@
 {
-    "version":  "0.3.0",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.3.0.exe",
-    "sha256":  "0a4a9f352b203a54740304e96ee83d6ed4cddd4a3af02137544dbc9379bf04d6",
-    "size":  3516416,
-    "notes":  "Long chats are remembered much better: search the earlier part, keep recent messages word for word, see and edit what the model remembers, and pin messages. Long chats on the phone no longer fail."
+    "version":  "0.3.1",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.3.1.exe",
+    "sha256":  "6da3cf0a865f427707de91002c24fd6de7a9f4558f2cafcb38d9f6de745ce7dd",
+    "size":  4401152,
+    "notes":  "Fixes the VCRUNTIME140.dll was not found error that stopped the model from starting on some PCs."
 }
