@@ -179,6 +179,19 @@ export function startCtx(hw, ctx) {
   return [ctx, 16, 8, 4].find(n => n <= ctx && fit(m, 'Q4_K_M', n, hw).status !== 'no') || ctx;
 }
 
+/** The longest conversation that keeps a model wholly on the graphics card. Where that is not
+ *  16K or more, the longest usual size that fits this PC at all. */
+export function autoCtx(model, quant, hw) {
+  const most = Math.min(128, model.ctx);
+  // With room to spare: when the engine runs short by even a little it moves part of the model
+  // off the card, and answers then come many times slower.
+  for (let n = Math.floor(most / 4) * 4; n >= 16; n -= 4) {
+    const f = fit(model, quant, n, hw);
+    if (f.status === 'gpu' && f.total <= f.vramLimit - 0.3) return n;
+  }
+  return [32, 16, 8, 4].find(n => n <= most && fit(model, quant, n, hw).status !== 'no') || Math.min(4, most);
+}
+
 export const gb = n => (n >= 10 ? Math.round(n) : n.toFixed(1)) + ' GB';
 
 // Hugging Face search ------------------------------------------------------

@@ -1,7 +1,7 @@
 {
-    "version":  "0.4.0",
-    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.4.0.exe",
-    "sha256":  "cd7aaf883f190c8d096e8edf7fedbfc106fffe0a37361a17b3be676c30191c58",
-    "size":  4411904,
-    "notes":  "Read other chats while one answers, programs keep running per project, manage projects in the side bar, and clearer messages when a model cannot start."
+    "version":  "0.5.0",
+    "url":  "https://creamyc.github.io/CC-AI/CC-AI-Setup-0.5.0.exe",
+    "sha256":  "aa187bd49487e33420cdd38a9200559d65cec52acc9dd453c0d6bee1a2bb4914",
+    "size":  4432384,
+    "notes":  "Find memories by meaning, context size picked for your PC, the model and window recover by themselves, faster follow-up answers and lighter long chats."
 }
